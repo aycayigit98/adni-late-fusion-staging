@@ -267,7 +267,7 @@ for i, col in enumerate(plot_features):
 for j in range(len(plot_features), len(axes)):
     axes[j].set_visible(False)
 
-fig.suptitle("Neuropsychological Features by Diagnostic Class\n(* = novel composite feature proposed in this study)",
+fig.suptitle("Neuropsychological Features by Diagnostic Class\n(* = composite feature proposed in this study)",
              fontsize=14, fontweight="bold", y=1.01)
 plt.tight_layout()
 plt.savefig(os.path.join(OUT_DIR, "np_02_feature_boxplots.png"),
