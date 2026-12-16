@@ -1,0 +1,14 @@
+# ADNI data must NOT be shared (ADNI Data Use Agreement)
+data/
+*.csv
+*.xlsx
+
+# Generated outputs (contain participant-level predictions)
+outputs/
+
+# Python / OS
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.spyproject/
+.DS_Store

@@ -1,0 +1,9 @@
+# Versions used in the paper (Python 3.9.13)
+scikit-learn==1.0.2
+xgboost==2.1.1
+shap==0.49.1
+numpy
+pandas
+scipy
+matplotlib
+seaborn
