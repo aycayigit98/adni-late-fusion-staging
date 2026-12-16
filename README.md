@@ -59,7 +59,7 @@ python src/05_nested_cv_fusion.py --reduced-np     # NP without diagnosis-defini
 python src/05_nested_cv_fusion.py --complete-case  # participants with NP, MRI and PET only
 ```
 
-The random seed is fixed at 42. Code comments and console messages are partly in Turkish.
+The random seed is fixed at 42.
 
 ## Citation
 
